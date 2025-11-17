@@ -46,7 +46,7 @@ Luego, son leídos por la clase `GestorDatos`, convertidos en objetos `CentroCul
 ## Instrucciones para clonar y ejecutar el proyecto
 1. Clonar el repositorio desde GitHub.
 ```bash
-Git clone [enlace]
+Git clone [https://github.com/monicafigueroaduoc/SalmonttApp.git]
 ```
 2. Habre el proyecto en IntelliJ IDEA.
 3. Ejecutar la clase org.example.ui.Main.
